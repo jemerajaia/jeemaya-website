@@ -1,0 +1,167 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'DM Serif Display', serif;
+}
+
+/* SAGE GREEN GRADIENT */
+body{
+min-height:100vh;
+background:linear-gradient(
+180deg,
+#c7d7c5,
+#b7c9b4,
+#a6bba3,
+#95ad93
+);
+color:#2f3e2f;
+}
+
+/* MAIN CONTAINER */
+.container{
+max-width:900px;
+margin:auto;
+padding:60px 20px;
+text-align:center;
+}
+
+h1{
+font-size:5.5rem;
+margin-bottom:10px;
+}
+
+.subtitle{
+margin-top: 150px;
+font-size:1.3rem;
+opacity:0.7;
+margin-bottom:10px;
+}
+
+.dedication{
+margin-bottom:200px;
+line-height:1.7;
+font-size:1.5rem;
+}
+
+.section{
+margin-bottom:35px;
+font-size:1.4rem;
+}
+
+.cinematic-title{
+    font-size:2.5rem;
+}
+
+
+/* PHOTO GRID CONTAINER */
+.photo-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+/* PHOTO CARD CONTAINER */
+.photo-card{
+position:relative;
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.photo-card img{
+width:100%;
+height:320px;
+object-fit:cover;
+display:block;
+}
+
+/* CAPTION */
+.caption{
+position:absolute;
+bottom:15px;
+left:15px;
+color:white;
+font-size:16px;
+text-shadow:0 0 10px rgba(0,0,0,0.6);
+}
+
+/* ROMANTIC FADE-IN */
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:all 1.2s ease;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+
+/* CENTER THE WHOLE VALENTINE SECTION */
+.valentine-box{
+position:relative;
+min-height:80vh;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+
+
+/* BUTTON AREA */
+.button-area{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+margin-top:25px;
+position:relative;
+}
+
+/* BUTTON STYLE */
+button{
+padding:14px 26px;
+font-size:18px;
+border:none;
+border-radius:14px;
+cursor:pointer;
+transition:0.3s ease;
+}
+
+#yesBtn{
+background:#6b8f71;
+color:white;
+}
+
+#noBtn{
+background:#a3b18a;
+color:white;
+position:relative;
+}
+
+/* HEART BURST PARTICLES */
+.heart{
+position:fixed;
+font-size:22px;
+pointer-events:none;
+animation:heartExplode 1.2s ease-out forwards;
+z-index:9999;
+}
+
+@keyframes heartExplode{
+0%{
+opacity:1;
+transform:translate(0,0) scale(1);
+}
+100%{
+opacity:0;
+transform:translate(var(--x),var(--y)) scale(2);
+}
+}
+
+
